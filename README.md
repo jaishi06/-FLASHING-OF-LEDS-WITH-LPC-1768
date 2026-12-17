@@ -1,59 +1,31 @@
-# FLASHING-OF-LEDS-WITH-LPC-1768
+# Exp 1 LED blinking using TinkerCad
 
 # AIM: 
-   To interface and toggle the led with ARM LPC 1768 microprocessor           
+
+To design and simulate a traffic light system using Arduino UNO and three LEDs in Tinkercad.
            
 # COMPONENTS REQUIRED:
 ##  HARDWARE:
-ARM LPC1768
+Arduino R4 wifi
+
 LED
+
 ## SOFTWARE:
-KEIL MICRO VISION 4.0 IDE
+Tinker Cad
 
 # PROCEDURE:
 
-
-⮚	Open the Keil software and select the New uvision project from Project Menu as shown below.
-⮚	Browse to your project folder and provide the project name and click on save.
-⮚	Once the project is saved a new pop up “Select Device for Target” opens, Select the controller (NXP: LPC1768) from NXP (founded by philips) and click on OK.
-⮚	Select the controller (NXP: LPC1768) and click on OK.
-⮚	As LPC1768 needs the startup code, click on Yes option to include the LPC17xx Startup file.
-⮚	Create a new file by file → new to write the program.
-⮚	Type the code.
-⮚	After typing the code save the file as main.c eg. (abc.c).
-⮚	Right click target and Add the suitable files to source group1 and header for the project.
-⮚	Add the main.c along with system_LPC17xx.c.
-⮚	Build the project and fix the compiler errors/warnings if any.
-⮚	Code is compiled with no errors. The .bin file is still not generated.
-⮚	Right Click on Target Options to select the option for generating .bin file.
-⮚	Set IROM1 start address as 0x2000. Bootloader will be stored from 0x0000- 0x2000 so application should start from 0x2000
-⮚	Write	the	command	to	generate	the .bin file	from
-.axf file
-Command: fromelf --bin projectname.axf --output filename.bin
-⮚	in c/c++ → include paths → desktop (00-libfiles).
-⮚	.Bin file is generated after a rebuild.
-⮚	Check the project folder for the generated .Bin file.
-
-# ADD FILES:
-Target1:
-Source group1:
-Startuplpc17xx.s, main.c (t), delay.c (t), systemlpc17xx.c (t), gpio.c (t)
-Header:
-Delay.h, stdutils.h, gpioi.h
-
-# PIN DIAGRAM :
- 
-
-# CIRCUIT DIAGRAM:
- 
- 
-# PROGRAM:
-
+LED blinking is used in traffic signal systems to control the flow of vehicles and improve road safety.
+Working:
+1.The red LED turns ON to indicate STOP.
+2.The yellow LED turns ON to indicate WAIT.
+3.The green LED turns ON to indicate GO.
+4.The LEDs switch sequentially with fixed time delays, simulating a traffic signal.
 
  
 # Output:
 
-
+<img width="1600" height="847" alt="ea9dbda2-cc12-4274-8965-973b152b8b97" src="https://github.com/user-attachments/assets/4b1377ba-e955-4402-b70a-05a1ab666c98" />
 
 
 
